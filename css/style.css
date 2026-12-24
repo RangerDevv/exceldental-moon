@@ -760,6 +760,8 @@ h1,h2,h3,h4,h5 { font-family: var(--font-h); font-weight: 700; line-height: 1.15
   display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;
 }
 .footer-bottom p { font-size: .9rem; color: rgba(255,255,255,.28); }
+.footer-bottom p a { color: rgba(255,255,255,.45); text-decoration: underline; text-underline-offset: .15em; }
+.footer-bottom p a:hover { color: var(--white); }
 
 /* =====================================================
    PAGE HEADER (inner pages)
